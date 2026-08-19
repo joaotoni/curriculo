@@ -16,10 +16,10 @@ const EmailButton: React.FC<EmailButtonProps> = ({ email, subject, body }) => {
   return (
     <button
       onClick={handleClick}
-      className="flex gap-2 items-center text-white px-4 py-2 rounded-lg hover:bg-third transition"
+      className="inline-flex items-center gap-2 px-6 py-3 rounded border border-outline-variant text-on-surface font-label-mono text-label-mono transition-all hover:border-primary-container hover:text-primary-container hover:scale-105 active:scale-95"
     >
-      <FaEnvelope size={20} />
-      E-mail
+      <FaEnvelope size={18} />
+      Email
     </button>
   );
 };

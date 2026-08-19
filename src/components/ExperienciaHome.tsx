@@ -1,54 +1,60 @@
 import { useRouter } from "next/router";
-import { experiencias } from "@/data/experiencias";
-import { useEffect, useState } from "react";
+import { motion } from "framer-motion";
+import { experienciasPorIdioma } from "@/data/experiencias";
+import { useTranslation } from "@/lib/i18n";
+import GlassPanel from "@/components/GlassPanel";
 
 export default function ExperienciaHome() {
   const router = useRouter();
-  const ultimaExperiencia = experiencias[0];
-  const [isVisible, setIsVisible] = useState(false);
-
-  useEffect(() => {
-    setTimeout(() => setIsVisible(true), 100);
-  }, []);
+  const { t, locale } = useTranslation();
+  const ultimaExperiencia = experienciasPorIdioma[locale][0];
 
   return (
-    <section id="experiencias" className="mb-12">
-      <h2 className="text-2xl font-semibold text-primary">💼 Minha Última Experiência</h2>
-      <div
-        className={`mt-4 bg-gray-900 bg-opacity-80 p-6 rounded-lg shadow-lg transform transition-all duration-700 ease-out ${isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
-          }`}
+    <section id="experiencias" className="mb-section-gap">
+      <h2 className="font-headline-md text-headline-md text-primary mb-6">{t.home.latestExperienceTitle}</h2>
+
+      <motion.div
+        initial={{ opacity: 0, y: 24 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.2 }}
+        transition={{ duration: 0.7, ease: "easeOut" }}
       >
-        <h3 className="text-lg font-semibold text-white">{ultimaExperiencia.cargo}</h3>
-        <p className="text-gray-300">{ultimaExperiencia.empresa} - {ultimaExperiencia.periodo}</p>
+        <GlassPanel className="rounded-xl p-6 md:p-8 glow-hover">
+          <h3 className="font-body-lg text-body-lg font-bold text-on-surface">{ultimaExperiencia.cargo}</h3>
+          <p className="font-body-md text-body-md text-secondary mt-1">
+            {ultimaExperiencia.empresa} — {ultimaExperiencia.periodo}
+          </p>
 
-        <ul className="list-disc list-inside mt-3 text-gray-400 space-y-2">
-          {ultimaExperiencia.descricao.map((item, i) => (
-            <li key={i}>{item}</li>
-          ))}
-        </ul>
-
-        <div className="mt-4">
-          <h4 className="text-white font-semibold">Tecnologias utilizadas:</h4>
-          <div className="flex flex-wrap gap-2 mt-2">
-            {ultimaExperiencia.tecnologias.map((tech, i) => (
-              <span
-                key={i}
-                className="bg-third px-3 py-1 rounded-full text-white text-sm font-medium shadow-md"
-              >
-                {tech}
-              </span>
+          <ul className="list-disc list-inside mt-4 text-on-surface-variant space-y-2 font-body-md text-body-md">
+            {ultimaExperiencia.descricao.map((item, i) => (
+              <li key={i}>{item}</li>
             ))}
+          </ul>
+
+          <div className="mt-6">
+            <h4 className="font-label-mono text-caption text-on-surface-variant uppercase mb-2">
+              {t.common.technologiesLabel}
+            </h4>
+            <div className="flex flex-wrap gap-2">
+              {ultimaExperiencia.tecnologias.map((tech, i) => (
+                <span
+                  key={i}
+                  className="font-label-mono text-caption px-3 py-1 rounded bg-surface-container-high border border-outline-variant text-secondary"
+                >
+                  {tech}
+                </span>
+              ))}
+            </div>
           </div>
-        </div>
+        </GlassPanel>
+      </motion.div>
 
-      </div>
-
-      <div className="flex justify-center mt-6">
+      <div className="flex justify-center mt-8">
         <button
           onClick={() => router.push("/experiencias")}
-          className="bg-third text-white px-5 py-2 rounded-lg hover:bg-secondary hover:text-black transition cursor-pointer shadow-md"
+          className="inline-flex items-center gap-2 px-6 py-3 rounded border border-outline-variant text-on-surface font-label-mono text-label-mono transition-all hover:border-primary-container hover:text-primary-container hover:scale-105 active:scale-95"
         >
-          Ver mais →
+          {t.common.seeMore} →
         </button>
       </div>
     </section>

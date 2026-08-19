@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "contact": "Contacto"
+  },
+  "common": {
+    "technologiesLabel": "Tecnologías utilizadas",
+    "backHome": "Volver al Inicio",
+    "seeMore": "Ver más",
+    "downloadCv": "Descargar Currículum",
+    "contactMe": "Ponerse en contacto",
+    "loading": "Cargando..."
+  },
+  "home": {
+    "badge": "Disponible para nuevas oportunidades",
+    "heroTitlePre": "Transformando ideas en ",
+    "heroTitleHighlight": "código",
+    "heroTitleSuf": " que funciona.",
+    "subtitle": "Desarrollador full-stack enfocado en aplicaciones de alto rendimiento, arquitecturas elegantes y experiencias de usuario fluidas.",
+    "ctaContact": "Ponerse en contacto",
+    "ctaExperience": "Ver experiencia",
+    "aboutPreview": {
+      "kicker": "Sobre mí",
+      "bioTitle": "El desarrollador detrás del código",
+      "bio": "Desarrollador con experiencia en proyectos full-stack y móviles, combinando front-ends responsivos con APIs de alto rendimiento. Disfruto resolver problemas complejos y convertir ideas en productos reales.",
+      "moreLink": "Saber más sobre mí",
+      "terminalRole": "desarrollador_full_stack",
+      "terminalInterestsLabel": "cat intereses.txt",
+      "interests": [
+        "Arquitectura de sistemas",
+        "Desarrollo móvil",
+        "UI/UX",
+        "Café"
+      ]
+    },
+    "latestExperienceTitle": "Mi última experiencia",
+    "contactCvTitle": "Mi currículum",
+    "contactCvText": "Descarga mi currículum en PDF para conocer más sobre mi trayectoria profesional.",
+    "contactTalkTitle": "¿Hablamos?",
+    "contactTalkText": "Escríbeme directamente por WhatsApp o correo electrónico."
+  },
+  "sobre": {
+    "heroTitle": "Construyendo sistemas robustos con código elegante.",
+    "heroText": "¡Hola! Mi nombre es João Antonio M. Taveira, soy desarrollador full-stack. Transito entre la lógica de back-end y las interfaces de usuario, buscando siempre rendimiento, escalabilidad y mantenibilidad en cada proyecto que asumo.",
+    "philosophyTitle": "Filosofía de desarrollo",
+    "philosophyItems": [
+      {
+        "title": "Código limpio",
+        "text": "Escribo código legible, mantenible y autoexplicativo. El código se lee muchas más veces de las que se escribe, así que la claridad es prioridad."
+      },
+      {
+        "title": "Enfoque en el usuario",
+        "text": "Toda decisión de arquitectura debe, al final, servir a la experiencia del usuario. El rendimiento y la confiabilidad son parte de un buen diseño."
+      },
+      {
+        "title": "Aprendizaje continuo",
+        "text": "El panorama tecnológico cambia rápido. Me mantengo actualizado con nuevas herramientas y metodologías para entregar las mejores soluciones."
+      }
+    ],
+    "skillsTitle": "Competencias",
+    "languagesTitle": "Lenguajes (vía GitHub)",
+    "languagesSubtitle": "Calculado a partir del uso real de código en mis repositorios públicos.",
+    "alsoTitle": "También trabajo con"
+  },
+  "experiencias": {
+    "title": "Experiencia Profesional",
+    "subtitle": "Una línea de tiempo de mi trayectoria construyendo sistemas full-stack robustos."
+  },
+  "footer": {
+    "tagline": "Diseñado pensando en el rendimiento."
+  }
+}

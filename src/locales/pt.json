@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "experience": "Experiência",
+    "contact": "Contato"
+  },
+  "common": {
+    "technologiesLabel": "Tecnologias utilizadas",
+    "backHome": "Voltar para Início",
+    "seeMore": "Ver mais",
+    "downloadCv": "Baixar Currículo",
+    "contactMe": "Entrar em contato",
+    "loading": "Carregando..."
+  },
+  "home": {
+    "badge": "Disponível para novas oportunidades",
+    "heroTitlePre": "Transformando ideias em ",
+    "heroTitleHighlight": "código",
+    "heroTitleSuf": " que funciona.",
+    "subtitle": "Desenvolvedor full-stack focado em aplicações performáticas, arquiteturas elegantes e experiências de usuário fluidas.",
+    "ctaContact": "Entrar em contato",
+    "ctaExperience": "Ver experiência",
+    "aboutPreview": {
+      "kicker": "Sobre mim",
+      "bioTitle": "O desenvolvedor por trás do código",
+      "bio": "Desenvolvedor com experiência em projetos full-stack e mobile, unindo front-end responsivo a APIs performáticas. Gosto de resolver problemas complexos e transformar ideias em produtos reais.",
+      "moreLink": "Saiba mais sobre mim",
+      "terminalRole": "desenvolvedor_full_stack",
+      "terminalInterestsLabel": "cat interesses.txt",
+      "interests": [
+        "Arquitetura de sistemas",
+        "Desenvolvimento mobile",
+        "UI/UX",
+        "Café"
+      ]
+    },
+    "latestExperienceTitle": "Minha última experiência",
+    "contactCvTitle": "Meu currículo",
+    "contactCvText": "Baixe meu currículo em PDF para saber mais sobre minha trajetória profissional.",
+    "contactTalkTitle": "Vamos conversar?",
+    "contactTalkText": "Fale comigo diretamente pelo WhatsApp ou pelo e-mail."
+  },
+  "sobre": {
+    "heroTitle": "Construindo sistemas robustos com código elegante.",
+    "heroText": "Olá! Meu nome é João Antonio M. Taveira, sou desenvolvedor full-stack. Transito entre lógica de back-end e interfaces de usuário, buscando sempre performance, escalabilidade e manutenibilidade em cada projeto que assumo.",
+    "philosophyTitle": "Filosofia de desenvolvimento",
+    "philosophyItems": [
+      {
+        "title": "Código limpo",
+        "text": "Escrevo código legível, sustentável e autoexplicativo. Código é lido muito mais vezes do que é escrito, então clareza é prioridade."
+      },
+      {
+        "title": "Foco no usuário",
+        "text": "Toda decisão de arquitetura deve, no fim, servir à experiência do usuário. Performance e confiabilidade fazem parte de um bom design."
+      },
+      {
+        "title": "Aprendizado contínuo",
+        "text": "O cenário tech muda rápido. Estou sempre me atualizando com novas ferramentas e metodologias para entregar as melhores soluções."
+      }
+    ],
+    "skillsTitle": "Competências",
+    "languagesTitle": "Linguagens (via GitHub)",
+    "languagesSubtitle": "Calculado a partir do uso real de código nos meus repositórios públicos.",
+    "alsoTitle": "Também trabalho com"
+  },
+  "experiencias": {
+    "title": "Experiência Profissional",
+    "subtitle": "Uma linha do tempo da minha trajetória construindo sistemas full-stack robustos."
+  },
+  "footer": {
+    "tagline": "Desenvolvido com performance em mente."
+  }
+}

@@ -1,5 +1,5 @@
-import React from 'react';
-import { FaWhatsapp } from 'react-icons/fa';
+import React from "react";
+import { FaWhatsapp } from "react-icons/fa";
 
 interface WhatsAppButtonProps {
   phoneNumber: string;
@@ -9,12 +9,15 @@ interface WhatsAppButtonProps {
 const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({ phoneNumber, message }) => {
   const handleClick = () => {
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
-    window.open(url, '_blank');
+    window.open(url, "_blank");
   };
 
   return (
-    <button onClick={handleClick} className='flex gap-2 items-center px-4 py-2 rounded-lg hover:bg-third transition'>
-      <FaWhatsapp size={20} />
+    <button
+      onClick={handleClick}
+      className="inline-flex items-center gap-2 px-6 py-3 rounded border border-outline-variant text-on-surface font-label-mono text-label-mono transition-all hover:border-primary-container hover:text-primary-container hover:scale-105 active:scale-95"
+    >
+      <FaWhatsapp size={18} />
       WhatsApp
     </button>
   );

@@ -1,0 +1,74 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "common": {
+    "technologiesLabel": "Technologies used",
+    "backHome": "Back to Home",
+    "seeMore": "See more",
+    "downloadCv": "Download Resume",
+    "contactMe": "Get in touch",
+    "loading": "Loading..."
+  },
+  "home": {
+    "badge": "Available for new opportunities",
+    "heroTitlePre": "Turning ideas into ",
+    "heroTitleHighlight": "code",
+    "heroTitleSuf": " that works.",
+    "subtitle": "Full-stack developer focused on high-performance applications, elegant architectures, and seamless user experiences.",
+    "ctaContact": "Get in touch",
+    "ctaExperience": "View experience",
+    "aboutPreview": {
+      "kicker": "About me",
+      "bioTitle": "The developer behind the code",
+      "bio": "Developer experienced in full-stack and mobile projects, combining responsive front-ends with high-performance APIs. I enjoy solving complex problems and turning ideas into real products.",
+      "moreLink": "More about me",
+      "terminalRole": "full_stack_developer",
+      "terminalInterestsLabel": "cat interests.txt",
+      "interests": [
+        "System architecture",
+        "Mobile development",
+        "UI/UX",
+        "Coffee"
+      ]
+    },
+    "latestExperienceTitle": "My latest experience",
+    "contactCvTitle": "My resume",
+    "contactCvText": "Download my resume as a PDF to learn more about my professional journey.",
+    "contactTalkTitle": "Let's talk?",
+    "contactTalkText": "Reach out directly via WhatsApp or email."
+  },
+  "sobre": {
+    "heroTitle": "Building robust systems with elegant code.",
+    "heroText": "Hi! My name is João Antonio M. Taveira, I'm a full-stack developer. I move between back-end logic and user interfaces, always aiming for performance, scalability, and maintainability in every project I take on.",
+    "philosophyTitle": "Development philosophy",
+    "philosophyItems": [
+      {
+        "title": "Clean code",
+        "text": "I write code that is readable, maintainable, and self-documenting. Code is read far more often than it's written, so clarity comes first."
+      },
+      {
+        "title": "User-centric",
+        "text": "Every architectural decision should ultimately serve the user experience. Performance and reliability are core to good design."
+      },
+      {
+        "title": "Continuous learning",
+        "text": "The tech landscape evolves fast. I keep up with new tools and methodologies to deliver the best solutions."
+      }
+    ],
+    "skillsTitle": "Skills",
+    "languagesTitle": "Languages (via GitHub)",
+    "languagesSubtitle": "Calculated from real code usage across my public repositories.",
+    "alsoTitle": "Also work with"
+  },
+  "experiencias": {
+    "title": "Professional Experience",
+    "subtitle": "A timeline of my journey building robust full-stack systems."
+  },
+  "footer": {
+    "tagline": "Engineered for performance."
+  }
+}
