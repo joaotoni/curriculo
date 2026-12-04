@@ -11,7 +11,8 @@
     "seeMore": "See more",
     "downloadCv": "Download Resume",
     "contactMe": "Get in touch",
-    "loading": "Loading..."
+    "loading": "Loading...",
+    "projectsLabel": "Client projects"
   },
   "home": {
     "badge": "Available for new opportunities",

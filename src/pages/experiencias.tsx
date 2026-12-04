@@ -5,6 +5,7 @@ import NavBar from "@/components/NavBar";
 import AmbientBackground from "@/components/AmbientBackground";
 import Footer from "@/components/Footer";
 import GlassPanel from "@/components/GlassPanel";
+import ProjetosLista from "@/components/ProjetosLista";
 import { useTranslation } from "@/lib/i18n";
 
 const nodeStyles = [
@@ -44,7 +45,7 @@ export default function Experiencias() {
             className="absolute left-6 md:left-1/2 top-0 bottom-0 w-0.5 -translate-x-1/2 bg-gradient-to-b from-primary-container/50 to-primary-container/5 origin-top"
             initial={{ scaleY: 0 }}
             whileInView={{ scaleY: 1 }}
-            viewport={{ once: true, amount: 0.1 }}
+            viewport={{ once: true, amount: "some" }}
             transition={{ duration: 1.5, ease: "easeOut" }}
           />
 
@@ -74,7 +75,7 @@ export default function Experiencias() {
                 <motion.div
                   initial={{ opacity: 0, y: 30 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.2 }}
+                  viewport={{ once: true, amount: "some" }}
                   transition={{ duration: 0.7, ease: "easeOut" }}
                   className={`ml-16 md:ml-0 md:w-5/12 ${style.opacity}`}
                 >
@@ -92,6 +93,10 @@ export default function Experiencias() {
                         <li key={i}>{item}</li>
                       ))}
                     </ul>
+
+                    {exp.projetos && exp.projetos.length > 0 && (
+                      <ProjetosLista titulo={t.common.projectsLabel} projetos={exp.projetos} />
+                    )}
 
                     <div className="flex flex-wrap gap-2">
                       {exp.tecnologias.map((tech, i) => (

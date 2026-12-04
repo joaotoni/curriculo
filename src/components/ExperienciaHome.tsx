@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { experienciasPorIdioma } from "@/data/experiencias";
 import { useTranslation } from "@/lib/i18n";
 import GlassPanel from "@/components/GlassPanel";
+import ProjetosLista from "@/components/ProjetosLista";
 
 export default function ExperienciaHome() {
   const router = useRouter();
@@ -16,7 +17,7 @@ export default function ExperienciaHome() {
       <motion.div
         initial={{ opacity: 0, y: 24 }}
         whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true, amount: 0.2 }}
+        viewport={{ once: true, amount: "some" }}
         transition={{ duration: 0.7, ease: "easeOut" }}
       >
         <GlassPanel className="rounded-xl p-6 md:p-8 glow-hover">
@@ -30,6 +31,12 @@ export default function ExperienciaHome() {
               <li key={i}>{item}</li>
             ))}
           </ul>
+
+          {ultimaExperiencia.projetos && ultimaExperiencia.projetos.length > 0 && (
+            <div className="mt-6">
+              <ProjetosLista titulo={t.common.projectsLabel} projetos={ultimaExperiencia.projetos} compacto />
+            </div>
+          )}
 
           <div className="mt-6">
             <h4 className="font-label-mono text-caption text-on-surface-variant uppercase mb-2">
